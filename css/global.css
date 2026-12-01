@@ -156,3 +156,9 @@ body {
   justify-content: space-between;
   transition: transform var(--transition-normal), background-color var(--transition-normal);
 }
+.card:hover{
+  transform: translateY(-0.4rem);
+  background-color: var(--color-bg-card-hover);
+  border-color: var(--color-primary);
+}
+
