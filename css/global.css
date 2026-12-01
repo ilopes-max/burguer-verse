@@ -73,6 +73,15 @@ body {
 .btn--primary:hover{
   background-color: var(--color-primary-hover);
 }
+.bnt--outline{
+  background-color: transparent;
+  border: 0.1rem solid var(--color-primary);
+  color: var(--color-primary);
+}
+.bnt--outline:hover{
+  background-color: var(--color-primary);
+  color: var(--color-text-main);
+}
 .hero{
   padding: 8rem 0;
   min-height: calc(100vh - 7rem);
